@@ -1,95 +1,61 @@
 # Bill of Materials
 
-**Final design:** one suspension corner (Design 1 base) with the wheel driven by a motor and resting on a roller; mechanical bike brake; sensors read by an Arduino. All prices in **CAD**. goBILDA prices listed in USD are converted at 1 USD = 1.36 CAD. *est.* = estimated cost (custom or 3D-printed part).
-
-**ID prefixes:** W = wheel, B = brakes, S = suspension, D = drivetrain, E = electronics, F = frame.
+Final BOM for the suspension and brake teaching model. All prices in CAD.
 
 ## Summary
 
-| Subsystem | Owner | Subtotal (CAD) |
-|---|---|---:|
-| Wheel | Rio12-eng (#16) | 80.06 |
-| Brakes | diegogeloso (#18) | 44.62 |
-| Suspension | mateo-arana (#17) | 63.03 |
-| Drivetrain | mateo-arana (#19) | 45.33 |
-| Electronics | omerwatch (#20) | 39.20 |
-| Frame | Team (CAD #24) | 66.21 |
-| **Total, parts priced** | | **338.45** |
+| Subsystem | Subtotal (CAD) |
+|---|---:|
+| Brakes | 34.14 |
+| Drivetrain | 45.33 |
+| Electronics | 33.91 |
+| Frame | 86.21 |
+| Hardware | 11.64 |
+| Roller | 12.81 |
+| Suspension | 63.04 |
+| Wheel | 53.00 |
+| **Total** | **340.08** |
 
-Budget (Spec 6, #39): $500.00. Remaining for parts not yet priced (below): $161.55.
+Budget (Spec 6, #39): $500.00.
 
 ## Parts
 
-| ID | Part | Specification | Source (part no.) | Qty | Unit (CAD) | Total (CAD) |
-|---|---|---|---|:---:|---:|---:|
-| **Wheel** | | | | | | |
-| W-01 | Wheel hub | 12 mm REX bore Hyper Hub; 16 mm pattern threaded holes + 4 holes on 32 mm pattern | goBILDA 1313-1632-4012 [2] (US$12.99) | 1 | 17.67 | 17.67 |
-| W-02 | Wheel and tire, pre-mounted | 1/5 scale, 192 mm OD × 72 mm wide; 14 mm centre hole, mounts on goBILDA 16 mm / 32 mm hole pattern | goBILDA 3616-0014-0192 [1] (US$39.99) | 1 | 54.39 | 54.39 |
-| W-03 | Wheel screws | M4 screws, wheel to hub | goBILDA [3] (est.) | 4 | 2.00 | 8.00 |
-| | **Wheel subtotal** | | | | | **80.06** |
-| **Brakes** | | | | | | |
-| B-01 | Brake rotor | 3 mm aluminum disc, bolted to the wheel with 12 × M3 | SendCutSend (est.) | 1 | 17.00 | 17.00 |
-| B-02 | Bike brake kit | Mechanical (cable-actuated) bike brake kit | Amazon | 1 | 11.87 | 11.87 |
-| B-03 | Caliper mounts | PETG; bracket to upright and stand on base | 3D printed (est.) | 1 | 2.25 | 2.25 |
-| B-04 | Hand lever + mount | PETG; M5 metal pivot; switch pocket and cable stops built in | 3D printed (est.) | 1 | 2.00 | 2.00 |
-| B-05 | Brake cable + housing kit | Galvanized slick cable, 1.6 mm; housing 1500 mm | Trek | 1 kit | 6.50 | 6.50 |
-| B-06 | Fasteners + return spring | M5 pivot screws and locknuts, M4 screws, M4 heat-set inserts, compression spring | MyFab stock (est.) | 1 set | 5.00 | 5.00 |
-| | **Brakes subtotal** | | | | | **44.62** |
-| **Suspension** | | | | | | |
-| S-01 | Flanged ball bearing | 12 mm ID, 32 mm OD, 10 mm thick | goBILDA 1601-1032-0012 | 4 | 8.61 | 34.44 |
-| S-02 | Upright | Bearing housing | 3D printed | 1 | 5.00 | 5.00 |
-| S-03 | Spherical rod end | PHS6, M6 × 1.0 female thread | Harfington PHS6 | 1 pack (2 pcs) | 11.59 | 11.59 |
-| S-04 | Upper wishbone | Control arm | 3D printed | 1 | 6.00 | 6.00 |
-| S-05 | Lower wishbone | Control arm | 3D printed | 1 | 6.00 | 6.00 |
-| | **Suspension subtotal** | | | | | **63.03** |
-| **Drivetrain** | | | | | | |
-| D-01 | Wheel driveshaft | 12 mm REX shaft, cut to length | goBILDA 12 mm REX | 1 | 8.31 | 8.31 |
-| D-02 | Telescopic universal-joint shaft | 12 mm keyed bore, 160–190 mm | BOLTTE 02GA-B12-L160/190 | 1 | 30.00 | 30.00 |
-| D-03 | Motor-side shaft | 12 mm hex shaft, cut to length | goBILDA | 1 | 7.02 | 7.02 |
-| | **Drivetrain subtotal** | | | | | **45.33** |
-| **Electronics** | | | | | | |
-| E-01 | DC gearmotor with encoder | 24 V, 30:1, 6 mm D-shaft; encoder gives wheel speed | E-S Motor 37SG-545-30-EN | 1 | 29.25 | 29.25 |
-| E-02 | Camber angle sensor (IMU) | GY-521 MPU6050, 3-axis accelerometer + gyro, mounted on the upright | GY-521 module (report 7.1) | 1 | 9.95 | 9.95 |
-| | **Electronics subtotal** | | | | | **39.20** |
-| **Frame** | | | | | | |
-| F-01 | Base frame | 20 × 20 mm V-slot extrusion, 2130 mm total (213 cm × $0.17/cm) | DNB3D 2020 V-slot | 1 | 36.21 | 36.21 |
-| F-02 | Motor bracket | 3 mm aluminum plate | SendCutSend (est.) | 1 | 10.00 | 10.00 |
-| F-03 | Roller bracket | 3 mm aluminum plate | SendCutSend (est.) | 2 | 10.00 | 20.00 |
-| | **Frame subtotal** | | | | | **66.21** |
-| | **TOTAL (parts priced)** | | | | | **338.45** |
+| Item | Subsystem | CAD name | Component / specification | Vendor / manufacturing method | Vendor part no. | Qty | Unit (CAD) | Total (CAD) |
+|---:|---|---|---|---|---|---:|---:|---:|
+| 1 | Brakes | B-01_BreakRotor_Al3mm | 3 mm aluminum rotor | SendCutSend | | 1 | 17.00 | 17.00 |
+| 2 | Brakes | B-02_BrakeSteelCable | Steel cable, 1.6 mm; housing 1500 mm | Trek Bikes | | 1 | 6.50 | 6.50 |
+| 3 | Brakes | B-03_BrakeHandle | PETG hand lever and mount | In-house 3D printing | | 1 | 2.00 | 2.00 |
+| 4 | Brakes | B-04_BreakCalliper | Cable-actuated mechanical caliper | Amazon / bike brake kit | | 1 | 8.64 | 8.64 |
+| 5 | Drivetrain | D-01_12mmHexShaft_DrivingShaft | 12 mm REX wheel driveshaft | goBILDA / cut to length | | 1 | 8.31 | 8.31 |
+| 6 | Drivetrain | D-02_12mmHexShaft_MotorShaft | 12 mm hex motor shaft | goBILDA / cut to length | | 1 | 7.02 | 7.02 |
+| 7 | Drivetrain | D-02_TelescopicUniversalJoint | Telescopic joint; 12 mm keyed bore, 160–190 mm | BOLTTE | 02GA-B12-L160/190 | 1 | 30.00 | 30.00 |
+| 8 | Electronics | E-01_DCMotor_ESMotor_37SG-545-30-EN | 24 V gearmotor, 30:1, encoder | E-S Motor | 37SG-545-30-EN | 1 | 29.25 | 29.25 |
+| 9 | Electronics | E-02_CamberAngleSensor_GY-521_MPU6050 | Upright IMU; two sensors budgeted | GY-521 module | GY-521 / MPU-6050 | 2 | 2.33 | 4.66 |
+| 10 | Frame | F-01_BaseFrame_2020Extrusion | 20 × 20 mm extrusion; 2130 mm total | Extrusion stock / cut to length | | 1 | 36.21 | 36.21 |
+| 11 | Frame | F-02_MotorBracket_AL3mm | 3 mm aluminum plate | Custom / SendCutSend | | 1 | 10.00 | 10.00 |
+| 12 | Frame | F-03_RollerBracket_AL3mm | 3 mm aluminum plate | Custom / SendCutSend | | 2 | 10.00 | 20.00 |
+| 13 | Frame | F-04_SuspensionBracket_AL3mm | 3 mm aluminum plate | Custom fabrication | | 2 | 10.00 | 20.00 |
+| 14 | Hardware | H-01_M5x10mm_SocketHead | M5 × 10 socket head screw | Bulk hardware / stock | | 12 | 0.35 | 4.20 |
+| 15 | Hardware | H-02_T-SlotNut_5278N51 | M5 T-slot nut | Zivon / bulk stock | 2020 M5 (alternative) | 10 | 0.05 | 0.50 |
+| 16 | Hardware | H-03_M5x25mm_91290A252 | M5 × 25 alloy steel socket screw | McMaster / bulk stock | 91290A252 | 4 | 0.40 | 1.60 |
+| 17 | Hardware | H-04_M5Nut_90591A260 | M5 zinc-plated hex nut | McMaster / bulk stock | 90591A260 | 6 | 0.10 | 0.60 |
+| 18 | Hardware | H-05_M5x30mm_91290A194 | M5 × 30 alloy steel socket screw | McMaster / bulk stock | 91290A194 | 2 | 0.62 | 1.24 |
+| 19 | Hardware | H-07_M3x10mm_91290A115 | M3 × 10 alloy steel socket screw | McMaster / bulk stock | 91290A115 | 14 | 0.25 | 3.50 |
+| 20 | Roller | R-01_12mmHexShaft_RollerShaft | 12 mm REX; 144 mm stock cut to 135 mm | goBILDA / cut to length | 2104-0012-0144 | 1 | 6.81 | 6.81 |
+| 21 | Roller | R-02_Roller_3DPrint | PETG ground roller | In-house 3D printing | | 1 | 6.00 | 6.00 |
+| 22 | Suspension | S-01_HexBearing_goBILDA_1601-1032-0012 | Flanged bearing | goBILDA | 1601-1032-0012 | 4 | 8.61 | 34.44 |
+| 23 | Suspension | S-02_Upright | Custom bearing housing | In-house 3D printing | | 1 | 5.00 | 5.00 |
+| 24 | Suspension | S-03_BallJointRod_Harfington_PHS6 | M6 spherical rod end | Harfington | PHS6 (2-pack) | 2 | 5.80 | 11.60 |
+| 25 | Suspension | S-04_UpperWishBone | Upper control arm | In-house 3D printing | | 1 | 6.00 | 6.00 |
+| 26 | Suspension | S-05_LowerWishBone | Lower control arm | In-house 3D printing | | 1 | 6.00 | 6.00 |
+| 27 | Wheel | W-01_Hub_GoBILDA_1313-1632-4012 | 12 mm REX hub; pair purchase | goBILDA | 1313-1632-4012 | 1 | 13.00 | 13.00 |
+| 28 | Wheel | W-02_Wheel_GoBILDA_3616-0014-0192 | 192 × 72 mm wheel; pair purchase | goBILDA | 3616-0014-0192 | 1 | 40.00 | 40.00 |
+| | | | | | | | **Total** | **340.08** |
 
-## In the design but not yet priced
+## Scope
 
-| Part | Needed for | Owner |
-|---|---|---|
-| R-01 Roller shaft (12 mm hex, cut to length) | Roller (CAD item 14) | mateo-arana |
-| R-02 Contact roller (3D printed) | Wheel rests on the roller (CAD item 15) | mateo-arana |
-| F-04 Suspension brackets x2 (3 mm aluminum plate) | Wishbone pivots (CAD item 16) | mateo-arana |
-| Roller speed sensor | Roller speed for slip (report 7.1) | omerwatch |
-| Arduino microcontroller | Reads and plots the sensors (user guide 5.0) | omerwatch |
-| Motor speed controller with knob | Runs E-01 (user guide 3.0) | omerwatch |
-| 24 V DC power supply | Spec 4 (24 V or less) | omerwatch |
-| Brake-lever limit switch (Digi-Key SS0750301F040P1A, about $1.72, 19-week lead time, see #46) | Cuts motor power when the brake is pulled (Spec 4) | omerwatch |
-| Shaft coupler (6 mm D to 12 mm hex) | Connects E-01 to D-03 (assembly guide 3.3) | mateo-arana |
-| Frame fasteners: 2020 corner connectors, T-slot nuts and bolts, M3 bolts | Assembly guide 1-8 (#33) | Rio12-eng |
-| Wiring and connectors | Electronics | omerwatch |
+Reading the sensors (Arduino, data logging and plotting) is out of scope for this design; the encoder and IMU are built in so a readout can be added later (backlog #41). The motor runs from the lab's bench power supply, which is not part of the BOM.
 
-No spring/damper is in the final CAD (Figure A), so shocks are not included (#32).
+## Sourcing risks
 
-## Labels to match between CAD and BOM (#24)
-
-- [ ] CAD item 5 uses a Wixroyd 65142-W2120 U-joint; the BOM lists BOLTTE 02GA-B12-L160/190 for D-02. Keep one
-- [ ] CAD item 17 (motor shaft) is labelled D-02; in the BOM it is D-03
-- [ ] CAD brake labels (B-01 rotor and cable, B-02 caliper, B-03 handle) differ from the BOM brake IDs (B-01 to B-06)
-- [ ] E-01 has a 6 mm D-shaft and D-03 is 12 mm hex, so the coupler above is needed
-
-## Sourcing risks and alternatives
-
-- goBILDA parts (W-01 hub, W-02 wheel, S-01, D-01, D-03): see contingency #47
-- Brake-lever limit switch lead time: see contingency #46
-
-## References
-
-1. goBILDA Wasteland Wheel, 192 mm × 72 mm (3616-0014-0192): https://www.gobilda.com/wasteland-wheel-192mm-diameter-72mm-width/
-2. goBILDA 1313 Series Hyper Hub, 12 mm REX bore (1313-1632-4012): https://www.gobilda.com/1313-series-hyper-hub-12mm-rex-bore/
-3. goBILDA hardware (M4 screws): https://www.gobilda.com/
+- goBILDA parts (wheel, hub, bearings, shafts): see contingency #47
